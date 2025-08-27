@@ -1,0 +1,17 @@
+{
+    "name": "william/algoritmosordenamiento",
+    "description": "algoritmos de ordenamiento",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "William\\Algoritmosordenamiento\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "William",
+            "email": "william.climaco@outlook.com"
+        }
+    ],
+    "require": {}
+}
